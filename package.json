@@ -1,0 +1,31 @@
+{
+  "name": "gemini-ask-skill",
+  "version": "1.0.0",
+  "description": "Claude Code Skill - 向 Google Gemini 发送问题并获取回复",
+  "main": "ask-gemini.js",
+  "scripts": {
+    "test": "node ask-gemini.js \"你好\"",
+    "ask": "node ask-gemini.js"
+  },
+  "keywords": [
+    "gemini",
+    "claude-code",
+    "ai",
+    "automation",
+    "browser",
+    "adspower"
+  ],
+  "author": "PC",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "playwright": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/gemini-ask-skill.git"
+  }
+}
